@@ -39,8 +39,8 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        # macos-15-intel is an Intel runner, macos-14 is Apple silicon
-        os: [ubuntu-latest, ubuntu-24.04-arm, windows-latest, windows-11-arm, macos-15-intel, macos-14]
+        # macos-15-intel is an Intel runner, macos-latest is Apple silicon
+        os: [ubuntu-latest, ubuntu-24.04-arm, windows-latest, windows-11-arm, macos-15-intel, macos-latest]        
         python_version: ['cp310-*', 'cp311-*', 'cp312-*', 'cp313-*', 'cp314-*', 'cp315-*']
 
     steps:
